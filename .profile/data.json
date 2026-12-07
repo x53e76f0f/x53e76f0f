@@ -1,5 +1,5 @@
 {
- "key": "bf11793e",
+ "key": "db9dea9c",
  "stars": 23,
  "contributions": 17,
  "repos": 13,
@@ -101,9 +101,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -112,7 +116,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 2
  },
  "pins": [
